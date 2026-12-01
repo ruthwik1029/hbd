@@ -1,0 +1,43 @@
+:root {
+  --her-bg-void: #140c11;
+  --her-bg-surface: #1d1218;
+  --her-bg-garden: #24161e;
+  --her-bg-panel: rgba(29, 18, 24, 0.9);
+  --her-paper-ivory: #fcf5ed;
+  --her-paper-ink: #341c27;
+
+  --her-ink-ivory: #fcf7f2;
+  --her-ink-secondary: #d7c3cb;
+  --her-ink-subtle: #a78e99;
+  --her-accent-champagne: #e5c99b;
+  --her-accent-rose: #e88ca5;
+  --her-accent-blush: #f7c5d2;
+  --her-accent-peach: #f6b89e;
+  --her-accent-coral: #ee8f7d;
+  --her-accent-lavender: #cbb7e8;
+  --her-accent-sage: #8fb399;
+  --her-accent-wine: #6e2541;
+
+  --her-border-muted: rgba(229, 201, 155, 0.24);
+  --her-border-strong: rgba(232, 140, 165, 0.48);
+
+  --her-font-display: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --her-font-editorial: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --her-font-handwriting: 'Caveat', 'Cormorant Garamond', cursive, serif;
+  --her-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --her-transition-fast: 200ms cubic-bezier(0.22, 1, 0.36, 1);
+  --her-transition-slow: 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --her-transition-fast: 0ms linear;
+    --her-transition-slow: 0ms linear;
+  }
+}
+
+[data-reduced-motion='true'] {
+  --her-transition-fast: 0ms linear;
+  --her-transition-slow: 0ms linear;
+}
